@@ -1,5 +1,8 @@
 # Clock Relic (时钟拾遗) — C++ Final Project
 
+> Name: Yu Yue (俞越)  
+> Student ID: 2510061  
+
 A Windows command-line turn-based combat game written in **C++11**, fully offline-buildable. The project implements all six characters, seven enemy types, six-element counters, status effects, eleven stages (including the two-wave stage 2-3), character growth, three save slots, and the complete story for 1-1 through 3-4 from the Setting Collection (设定集).
 
 ![Battle screen](slides/assets/battle_screen.png)
