@@ -1,0 +1,6 @@
+version=1
+cleared=
+team=AdlerAsas,Chen
+level.AdlerAsas=1
+level.Chen=1
+story_seen=
