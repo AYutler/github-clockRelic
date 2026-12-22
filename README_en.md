@@ -172,6 +172,7 @@ The same seed produces an identical log hash; different seeds produce different 
 
 ```
 final project/
+├── build/               clock_relic.exe
 ├── src/
 │   ├── main.cpp
 │   ├── core/            Types.hpp  Rng.hpp  TextUtil.hpp  Console.hpp

@@ -172,6 +172,7 @@ powershell -ExecutionPolicy Bypass -File .\tests\run_tests.ps1
 
 ```
 final project/
+├── build/               clock_relic.exe
 ├── src/
 │   ├── main.cpp
 │   ├── core/            Types.hpp  Rng.hpp  TextUtil.hpp  Console.hpp
